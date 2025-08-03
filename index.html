@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>quiz app</title>
+  <script>
+    function showresult() {
+      console.log("Button is triggered");
+
+      // Get all radio buttons with name 'option'
+      const options = document.getElementsByName("option");
+      let selectedValue = null;
+
+      // Loop through to find the checked radio
+      for (let i = 0; i < options.length; i++) {
+        if (options[i].checked) {
+          selectedValue = options[i].value;
+          break;
+        }
+      }
+
+      const resultPara = document.getElementById("result");
+
+      // Check the correct answer
+      if (selectedValue === "5") {
+        resultPara.innerText = "Yes, this is the correct option!";
+      } else {
+        resultPara.innerText = "Please try again.";
+      }
+    }
+  </script>
+</head>
+<body> 
+  
+  <form style="text-align: center;">
+    <h3>Q1: What is 1 + 4?</h3>
+  <p>Choose the option:</p>
+    <label><input type="radio" name="option" value="3" /> a: 3</label><br/>
+    <label><input type="radio" name="option" value="7" /> b: 7</label><br/>
+    <label><input type="radio" name="option" value="5" /> c: 5</label><br/>
+    <label><input type="radio" name="option" value="2" /> d: 2</label><br/><br/>
+    
+    <p id="result">Result: </p>
+    <input type="button" value="Show Result" onclick="showresult()" />
+  </form>
+</body>
+</html>
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculation Game</title>
+  <script>
+    function showresult() {
+      console.log("Button is triggered");
+
+      const result1 = document.getElementById("result1");
+      const result2 = document.getElementById("result2");
+      const result3 = document.getElementById("result3");
+
+      // --- Question 1 ---
+      const q1Options = document.getElementsByName("option1");
+      let answer1 = null;
+      for (let i = 0; i < q1Options.length; i++) {
+        if (q1Options[i].checked) {
+          answer1 = q1Options[i].value;
+          break;
+        }
+      }
+      result1.innerText = answer1 === "5" ? " Correct!" : "Wrong. Try again.";
+
+      // --- Question 2 ---
+      const q2Options = document.getElementsByName("option2");
+      let answer2 = null;
+      for (let i = 0; i < q2Options.length; i++) {
+        if (q2Options[i].checked) {
+          answer2 = q2Options[i].value;
+          break;
+        }
+      }
+      result2.innerText = answer2 === "9" ? "Correct!" : " Wrong. Try again.";
+
+      // --- Question 3 ---
+      const q3Options = document.getElementsByName("option3");
+      let answer3 = null;
+      for (let i = 0; i < q3Options.length; i++) {
+        if (q3Options[i].checked) {
+          answer3 = q3Options[i].value;
+          break;
+        }
+      }
+      result3.innerText = answer3 === "6" ? "Correct!" : " Wrong. Try again.";
+    }
+  </script>
+</head>
+<body>
+  <h2>Calculation Quiz</h2>
+
+  <!-- Question 1 -->
+  <!-- <h3>Q1: What is 1 + 4?</h3>
+  <label><input type="radio" name="option1" value="3" /> a: 3</label><br/>
+  <label><input type="radio" name="option1" value="7" /> b: 7</label><br/>
+  <label><input type="radio" name="option1" value="5" /> c: 5</label><br/>
+  <label><input type="radio" name="option1" value="2" /> d: 2</label><br/>
+  <p id="result1">Result: </p>
+
+  <!-- Question 2 -->
+  <!-- <h3>Q2: What is 4 + 5?</h3>
+  <label><input type="radio" name="option2" value="8" /> a: 8</label><br/>
+  <label><input type="radio" name="option2" value="9" /> b: 9</label><br/>
+  <label><input type="radio" name="option2" value="10" /> c: 10</label><br/>
+  <label><input type="radio" name="option2" value="7" /> d: 7</label><br/>
+  <p id="result2">Result: </p>
+
+  <!-- Question 3 -->
+  <!-- <h3>Q3: What is 3 + 3?</h3>
+  <label><input type="radio" name="option3" value="5" /> a: 5</label><br/>
+  <label><input type="radio" name="option3" value="6" /> b: 6</label><br/>
+  <label><input type="radio" name="option3" value="7" /> c: 7</label><br/>
+  <label><input type="radio" name="option3" value="8" /> d: 8</label><br/>
+  <p id="result3">Result: </p>
+
+  <br/>
+  <input type="button" value="Check All Results" onclick="showresult()" />
+</body>
+</html> --> 
+
+
+
+
+
